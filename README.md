@@ -101,3 +101,6 @@ Made with focus on simplicity, learning, and accessibility.
 This project is for **educational and informational purposes only**. It is not a replacement for professional medical advice.
 
 ---
+
+Project Overview Video:
+https://www.youtube.com/shorts/flZVbe7xe4w
